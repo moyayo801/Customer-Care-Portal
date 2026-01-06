@@ -36,8 +36,8 @@ npm run dev
 
 ### Screenshots
 ## Login Page 
-![Login Page](screenshots\login page.PNG)
+![Login Page](screenshots/login%20page.PNG)
 ## Home Page 
-![Home Page](screenshots\home page.PNG)
+![Home Page](screenshots/home%20page.PNG)
 ## Dashboard Page 
-![Dashboard Page](screenshots\dashboard page.PNG)
+![Dashboard Page](screenshots/dashboard%20page.PNG)
